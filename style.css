@@ -1,3 +1,20 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* PAGE BACKGROUND */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #d32f2f, #b71c1c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 /* HEADER */
 .app-header {
     position: fixed;
@@ -6,7 +23,7 @@
     width: 100%;
     height: 64px;
     padding: 0 30px;
-    background: rgba(255, 255, 255, 0.15);
+    background: rgba(255, 255, 255, 0.12);
     backdrop-filter: blur(12px);
     display: flex;
     align-items: center;
@@ -18,7 +35,6 @@
 .logo {
     font-size: 20px;
     font-weight: 700;
-    letter-spacing: 0.5px;
 }
 
 .header-actions a {
@@ -32,7 +48,111 @@
     opacity: 1;
 }
 
-/* PUSH LOGIN BOX DOWN */
+/* LOGIN CARD */
 .login-box {
+    background: #ffffff;
+    width: 100%;
+    max-width: 380px;
+    padding: 35px 30px;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.8s ease;
     margin-top: 90px;
+}
+
+/* TITLE */
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #b71c1c;
+    font-weight: 600;
+}
+
+/* FORM GROUP */
+.form-group {
+    margin-bottom: 18px;
+}
+
+/* LABEL */
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #d32f2f;
+    box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.25);
+    outline: none;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #d32f2f, #b71c1c);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(211, 47, 47, 0.45);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}
+
+.footer a {
+    color: #d32f2f;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 420px) {
+    .login-box {
+        padding: 25px 20px;
+    }
 }
